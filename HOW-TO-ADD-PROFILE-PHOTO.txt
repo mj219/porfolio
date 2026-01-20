@@ -1,0 +1,17 @@
+TO SHOW YOUR PHOTO ON THE PORTFOLIO
+====================================
+
+1. Save your profile picture in the "public" folder with one of these names:
+   - profile.jpg
+   - profile.png
+   - profile.jpeg
+
+2. The file must be directly inside the "public" folder.
+
+   Correct:   public\profile.jpg
+   Wrong:     profile.jpg (project root)
+   Wrong:     public\images\profile.jpg
+
+3. Restart or refresh the dev server (npm run dev) after adding the file.
+
+If the file is missing, the site shows your initials "MJC" instead.
