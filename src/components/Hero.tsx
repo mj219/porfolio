@@ -73,7 +73,7 @@ export function Hero() {
           <span className="block text-white">
             {mounted && <AnimatedText text="Hi, I'm" delay={300} />}
           </span>
-          <span className="block bg-gradient-to-r from-cyan-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent">
+          <span className="block text-cyan-400 drop-shadow-lg">
             {mounted && <AnimatedText text="Mark Jovan" delay={600} />}
           </span>
         </h1>
