@@ -69,12 +69,9 @@ export function Hero() {
         </div>
 
         {/* Main heading with letter animation */}
-        <h1 className="animate-hero-item font-display text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl">
-          <span className="block text-[var(--foreground)]">
-            {mounted && <AnimatedText text="Hi, I'm" delay={300} />}
-          </span>
-          <span className="mt-2 block text-gradient">
-            {mounted && <AnimatedText text="Mark Jovan" delay={600} />}
+        <h1 className="animate-hero-item font-display text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl flex flex-col gap-2">
+          <span className="text-white">
+            {mounted && <AnimatedText text="Hi, I'm Mark Jovan" delay={300} />}
           </span>
         </h1>
 
