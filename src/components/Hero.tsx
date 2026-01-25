@@ -73,7 +73,7 @@ export function Hero() {
           <span className="block text-white">
             {mounted && <AnimatedText text="Hi, I'm" delay={300} />}
           </span>
-          <span className="block text-cyan-400 drop-shadow-lg">
+          <span className="block text-white drop-shadow-lg animate-pulse" style={{ animation: "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite, glow 3s ease-in-out infinite" }}>
             {mounted && <AnimatedText text="Mark Jovan" delay={600} />}
           </span>
         </h1>
